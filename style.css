@@ -400,7 +400,7 @@
         width: 35vw;
     }
   .cardcontainer {
-    height: 55vh;
+    height: 57vh;
     margin: 0;
     justify-content: center;
 }
@@ -428,7 +428,7 @@
     }
 .playbar {
    /* background-color: red; */
-   bottom: 30px;
+   bottom: 14px;
 
 }
 .sign-upbtn{
