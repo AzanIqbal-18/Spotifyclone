@@ -3,6 +3,19 @@ let currentsong = new Audio();
 let songs = [];
 let currentPlaylist = [];
 let currentFolder = "";
+const alertBtns = document.querySelectorAll(".button");
+const searche=document.querySelector(".find")
+searche.addEventListener("click", () => {
+    alert("Sorry this feature is not added yet")
+  });
+
+alertBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    alert("Sorry this feature is not added yet")
+  });
+});
+
+
 
 // ===============================
 // FORMAT TIME
